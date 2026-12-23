@@ -1,0 +1,37 @@
+# 📋 Changelog
+
+Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
+
+## 📅 23 December 2026 · 22:04
+
+Clearer emails in your language, simpler billing, a better mobile layout, and many small fixes across the platform.
+
+### ✨ New
+
+- 📧 **Emails in your language:** emails now come in English, French, Arabic or Chinese, and follow your light or dark theme.
+- 📂 **Pick up where you left off:** SCADALGERIA reopens the last project you used. If you only have one project, it opens by itself.
+- 🔄 **Audit:** a Refresh button now sits next to Clear filters.
+- 🧮 **Formula editor:** `LIKE` and `NOT LIKE` are now suggested as you type, and formulas, triggers and scripts share the same suggestions and help.
+
+### 🚀 Improved
+
+- 💳 **Billing:** the price updates by itself as you change your plan. The extra "Calculate final price" step is gone.
+- 🧾 **Pro forma invoices:** they now use the invoice language from your billing profile, and list only the capacity you are adding.
+- 🏠 **Billing address:** the field has three lines and can be resized, and invoices keep your line breaks.
+- 📱 **On your phone:** tabs and filters are arranged in two columns, page titles stay on one line, and the Historian toolbar fits on a single line.
+- ⏳ **Loading:** only the part of the page that is changing shows as loading, with a single progress bar.
+- 🌍 **Wording:** many texts are shorter and clearer in all four languages.
+- 🎨 **Look and feel:** dialogs, icons and drag and drop now behave the same way across pages.
+
+### 🛠️ Fixed
+
+- 🏷️ **Workspace names:** the name of a deleted workspace can be used again right away, and choosing a name already in use shows a clear message.
+- 🖊️ **Designer:** selecting several objects now shows their position, size and rotation together.
+- 🔢 **Formulas:** `abs` on a whole number now gives a whole number.
+- 🔌 **Connections:** opening another connection no longer skips your unsaved changes. You are asked to save or discard them first.
+- 🚨 **Alarms:** your name no longer appears twice on messages you send in incident details.
+- 📜 **Audit:** projects created automatically with a new workspace are no longer shown as created by an unknown person.
+
+### 💡 Good to know
+
+- **Joining text in formulas:** adding two texts now joins them, so `'1' + '2'` gives `'12'` instead of `3`. If one of your formulas adds numbers stored as text, please check it.
