@@ -2,6 +2,10 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 24 December 2026 · 11:30
+
+🔧 Maintenance and reliability improvements.
+
 ## 📅 24 December 2026 · 10:55
 
 Clearer invoices, the same language order everywhere in the app, and filters that keep up with you.
