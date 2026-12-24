@@ -2,6 +2,22 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 24 December 2026 · 10:55
+
+Clearer invoices, the same language order everywhere in the app, and filters that keep up with you.
+
+### 🚀 Improved
+
+- 🧾 **Invoices:** text always stays at its normal, readable size. Longer invoices continue on a second page.
+- 💰 **Base price:** invoices now show what the Base subscription costs on its own, with each upgrade listed below it, so the total is easy to follow.
+- ➕ **Upgrade invoices:** a short note explains that you only pay for the added capacity, not for the Base subscription again.
+- 🌍 **Languages:** language menus now always use the same order: English, Arabic, French, Chinese.
+- ✍️ **Wording:** invoice texts are clearer and more consistent in all four languages, including amounts written in words in Arabic and French.
+
+### 🛠️ Fixed
+
+- 🔎 **Filters:** quickly switching a filter back to its previous value now always works, in Audit, Alarms, Connections, Reports and Billing.
+
 ## 📅 23 December 2026 · 22:04
 
 Clearer emails in your language, simpler billing, a better mobile layout, and many small fixes across the platform.
