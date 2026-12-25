@@ -2,6 +2,22 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 26 December 2026 · 00:04
+
+The industrial image library is more than three times larger.
+
+### ✨ New
+
+- 🏭 **Industrial images:** 488 new drawings are ready to use in your Screens, from sensors, valves and tanks to furnaces, conveyors and packaging machines. Most of them can move, change color or show live values from your tags. Find them in Assets, under Platform.
+
+### 🚀 Improved
+
+- 🎨 **Refreshed drawings:** 53 existing images have a newer version, and some of them can now react to live values.
+
+### 💡 Good to know
+
+- 🖼️ **Your Screens:** a Screen that already uses one of the refreshed images keeps its current version.
+
 ## 📅 25 December 2026 · 23:35
 
 Alarms and automations now react on time, and billing lists are easier to use on a phone.
