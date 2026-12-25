@@ -2,6 +2,21 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 25 December 2026 · 09:33
+
+A much faster first load, smoother formula and script editing, and better reliability.
+
+### 🚀 Improved
+
+- ⚡ **Loading:** opening SCADALGERIA for the first time now downloads less than half as much, so it starts faster, especially on a slow or mobile connection.
+- 🌍 **Languages:** the app only downloads the language you use. If a language cannot be loaded, a clear message tells you what to do.
+- 🔧 **Reliability:** SCADALGERIA recovers by itself from more kinds of short interruptions.
+
+### 🛠️ Fixed
+
+- ✍️ **Formula, trigger and script editors:** in full screen, suggestions now open right where you type.
+- 🖼️ **Designer:** if an image state saved long ago is no longer supported, the message now tells you to choose a new image.
+
 ## 📅 24 December 2026 · 11:30
 
 🔧 Maintenance and reliability improvements.
