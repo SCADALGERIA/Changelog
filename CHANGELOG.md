@@ -2,6 +2,24 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 25 December 2026 · 20:26
+
+Moving machines are now much simpler to set up in the Designer, and numbers on your images read cleanly.
+
+### ✨ New
+
+- 🔁 **Looping motion:** machines that repeat a movement, such as a pumping unit, a shaker or a rotor, now run from a single speed tag. One value sets how fast the whole machine moves, and it moves smoothly.
+- 🔢 **Numbers on images:** a text on an image can now show a number with the decimals you choose, and a text of your choice when no value is available.
+
+### 🚀 Improved
+
+- 🛢️ **Industrial images:** the beam pumping unit, the shale shaker and the progressing cavity pump use the new looping motion, so they need far fewer settings.
+- 🗑️ **Deleting an account or a workspace:** the confirmation now tells you exactly how many days your data is kept before it is permanently removed.
+
+### 💡 Good to know
+
+- 🎛️ **Dial transmitters:** the round and panel dial transmitters have a simpler set of effects. If a Screen used the removed one, the Designer tells you which image to update.
+
 ## 📅 25 December 2026 · 09:33
 
 A much faster first load, smoother formula and script editing, and better reliability.
