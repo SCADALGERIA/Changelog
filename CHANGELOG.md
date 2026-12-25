@@ -2,6 +2,26 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 25 December 2026 · 23:35
+
+Alarms and automations now react on time, and billing lists are easier to use on a phone.
+
+### ✨ New
+
+- 🧾 **Billing:** Invoices and Transactions now have buttons to filter, clear the filters and refresh the list. On a phone, the filter opens only when you need it.
+
+### 🚀 Improved
+
+- ⚡ **Scripts:** a script linked to a trigger now reacts within about a second, and a change that arrives while the script is busy is no longer missed.
+- 📱 **Account settings:** on a phone, the tabs always stay in two neat columns.
+- 🌍 **Languages:** many texts that were still in English are now translated into French, Arabic and Chinese.
+- 🗑️ **Deleting a tag:** the confirmation now reminds you that reports using it will need another tag.
+
+### 🛠️ Fixed
+
+- 🔔 **Shelved alarms:** an alarm you shelve now comes back by itself when the time you chose ends.
+- ⏱️ **Triggers:** a trigger with a delay now completes even if the value does not change again.
+
 ## 📅 25 December 2026 · 20:26
 
 Moving machines are now much simpler to set up in the Designer, and numbers on your images read cleanly.
