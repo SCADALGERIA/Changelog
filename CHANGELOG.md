@@ -2,6 +2,32 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 26 December 2026 · 06:38
+
+Talk to us without leaving SCADALGERIA, find the right image faster, and get a reminder before your subscription ends.
+
+### ✨ New
+
+- 💬 **Support tickets:** open a ticket from the new icon in the side menu, choose what it is about, add images and follow the conversation. Each ticket has its own number, answers appear right away, and the icon tells you when there is a new one.
+- 🧾 **Renewal reminder:** seven days before a paid subscription ends, the workspace owner gets an email with the current configuration and a pro forma for the next period.
+- 🗂️ **Image categories:** 680 images now have a type of equipment and the industries that use them, so you can filter by pumps, valves, water, oil and gas and many more.
+- 🧰 **More images:** new drawings for everyday needs, such as a barcode scanner, a machine vision camera, a forklift, a warning sign and a first aid cabinet.
+- 🎨 **One cable, several looks:** a power cable can now be shown as AC, DC or earth, and a network cable as fibre optic or fieldbus, on the same image.
+
+### 🚀 Improved
+
+- ⚡ **Assets:** the image library loads, scrolls and opens faster, even with hundreds of images.
+- ✉️ **Emails:** a cleaner design with buttons that are easier to read, in light and dark.
+- 💧 **Welcome screen:** new workspaces start with a small water station you can run in Simulation: start the pump, set the tank level and watch it move.
+
+### 🛠️ Fixed
+
+- 🖼️ **Designer:** an image state that can no longer be shown now says so instead of leaving an empty box.
+
+### 💡 Good to know
+
+- 🔌 **Cables:** cables and cable trays that only differed in color are now one image. Your Screens keep the image they already use.
+
 ## 📅 26 December 2026 · 00:04
 
 The industrial image library is more than three times larger.
