@@ -2,6 +2,18 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 26 December 2026 · 13:25
+
+Every SCADALGERIA image now shows only once in Assets.
+
+### 🛠️ Fixed
+
+- 🖼️ **Images:** older copies no longer show beside the current ones, and every SCADALGERIA image has its type of equipment, so filters find all of them.
+
+### 💡 Good to know
+
+- 📌 **Your Screens:** a Screen that already uses an older copy keeps it.
+
 ## 📅 26 December 2026 · 06:38
 
 Talk to us without leaving SCADALGERIA, find the right image faster, and get a reminder before your subscription ends.
