@@ -2,6 +2,28 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 27 December 2026 · 12:20
+
+Clearer emails, complete alarm statistics, and many small corrections across SCADALGERIA.
+
+### 🚀 Improved
+
+- ✉️ **Emails:** every email now has the same clear layout and wording, in all four languages.
+- 📄 **Report viewer:** its buttons and messages now follow your language.
+- 🖼️ **Screens:** a Screen keeps its SCADALGERIA image, and can still be saved, after that image is retired from Assets.
+
+### 🛠️ Fixed
+
+- 🔔 **Alarm statistics:** durations that were missing on older alarms are filled in, and alarm events that arrive up to 21 days late now count.
+- 📈 **History:** more of the values that a device sends late, after a reconnection, are kept.
+- 🗂️ **Projects:** the name of a deleted project can be used again at once.
+- ✏️ **Names:** an apostrophe, as in Place de l'Indépendance, is now accepted.
+- 🧾 **Invoices:** dates and document numbers follow Algeria time.
+
+### 💡 Good to know
+
+- ⚙️ **Scripts:** a Script that writes an Output tag now sends the command to the device. Check such Scripts before you use them with real equipment.
+
 ## 📅 26 December 2026 · 13:25
 
 Every SCADALGERIA image now shows only once in Assets.
