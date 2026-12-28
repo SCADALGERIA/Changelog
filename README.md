@@ -7,7 +7,7 @@
 
 # 📋 SCADALGERIA changelog
 
-What changed in SCADALGERIA. Every update to the platform is recorded here, newest first.
+What changed in [SCADALGERIA](https://scadalgeria.com), the cloud SCADA and Industrial IoT platform for real-time supervision and control. Every update is recorded here, newest first.
 
 👉 **[Read the changelog](CHANGELOG.md)** · 🔔 To be notified, choose **Watch → Custom → Releases** at the top of this page.
 
@@ -26,4 +26,4 @@ Updates are applied for everyone automatically. You have nothing to install.
 
 ---
 
-🌐 [scadalgeria.com](https://scadalgeria.com) · 🖥️ [Open the app](https://app.scadalgeria.com) · 📖 [Documentation](https://docs.scadalgeria.com) · 💼 [LinkedIn](https://www.linkedin.com/company/SCADALGERIA) · 📸 [Instagram](https://www.instagram.com/scadalgeria/) · 👍 [Facebook](https://www.facebook.com/SCADALGERIA)
+🌐 [scadalgeria.com](https://scadalgeria.com) · 🖥️ [Open the app](https://app.scadalgeria.com) · 📖 [Documentation](https://docs.scadalgeria.com) · 💼 [LinkedIn](https://www.linkedin.com/company/SCADALGERIA) · 📸 [Instagram](https://www.instagram.com/scadalgeria/) · 👍 [Facebook](https://www.facebook.com/SCADALGERIA) · ▶️ [YouTube](https://www.youtube.com/@scadalgeria) · ✉️ [contact@scadalgeria.com](mailto:contact@scadalgeria.com)
