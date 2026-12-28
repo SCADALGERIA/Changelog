@@ -2,6 +2,18 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 28 December 2026 · 03:08
+
+Clearer online payments, and easier support tickets on a phone.
+
+### 🚀 Improved
+
+- 💬 **Support tickets on a phone:** while you write, the conversation and the Send button stay visible above the keyboard, and the keyboard stays open after you send a message.
+
+### 🛠️ Fixed
+
+- 💳 **Online payment:** the smallest amount that can be paid online is 50 DZD. An order below it now says so before you confirm, instead of failing afterwards.
+
 ## 📅 27 December 2026 · 12:20
 
 Clearer emails, complete alarm statistics, and many small corrections across SCADALGERIA.
