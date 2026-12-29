@@ -24,6 +24,10 @@ Each update is named after the date and time it was released, in Algeria time (U
 
 Updates are applied for everyone automatically. You have nothing to install.
 
+## Announcements
+
+News, events, new videos, planned maintenance and changes that concern you are in the **[announcements](ANNOUNCEMENTS.md)**.
+
 ---
 
 🌐 [scadalgeria.com](https://scadalgeria.com) · 🖥️ [Open the app](https://app.scadalgeria.com) · 📖 [Documentation](https://docs.scadalgeria.com) · 💼 [LinkedIn](https://www.linkedin.com/company/SCADALGERIA) · 📸 [Instagram](https://www.instagram.com/scadalgeria/) · 👍 [Facebook](https://www.facebook.com/SCADALGERIA) · ▶️ [YouTube](https://www.youtube.com/@scadalgeria) · ✉️ [contact@scadalgeria.com](mailto:contact@scadalgeria.com)
