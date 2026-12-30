@@ -2,6 +2,19 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 30 December 2026 · 03:24
+
+Giveaways for our community on Telegram and Discord.
+
+### ✨ New
+
+- 🎁 **Giveaways:** we can now give away vouchers for SCADALGERIA on Telegram and Discord. Take part with one button. The winners are drawn by chance, and each one gets a code in a private message.
+- 🤝 **One draw for everyone:** a giveaway runs in both places at the same time. If you have not won before, your chance is higher, so that more people get to try a paid plan.
+
+### 🚀 Improved
+
+- 📣 **Announcements:** what we announce inside the app now also reaches Telegram and Discord.
+
 ## 📅 28 December 2026 · 03:08
 
 Clearer online payments, and easier support tickets on a phone.
