@@ -2,6 +2,23 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 1 January 2027 · 02:47
+
+Every date and time in SCADALGERIA now follows Algeria time.
+
+### 🚀 Improved
+
+- 🕐 **Dates and times:** pages, charts, reports, emails and downloaded files all show Algeria time, whatever the clock of your computer or phone says.
+- 🗂️ **Projects:** every project uses Algeria time, so you no longer have to choose a time zone.
+
+### 🛠️ Fixed
+
+- 📜 **Audit:** its times were one hour behind, and are now right.
+
+### 💡 Good to know
+
+- 📄 **Downloaded files:** the times in a CSV file now end with +01:00, which marks Algeria time. They are the same moments as before.
+
 ## 📅 30 December 2026 · 03:24
 
 Giveaways for our community on Telegram and Discord.
