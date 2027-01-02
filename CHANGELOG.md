@@ -2,6 +2,23 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 2 January 2027 · 11:34
+
+A new guide to the Designer, and tags described in your language.
+
+### ✨ New
+
+- 📚 **Documentation:** a new Designer section shows how to choose a control, add buttons and setpoints, move between Screens and arrange a Screen, with pictures in all four languages.
+
+### 🚀 Improved
+
+- 🏷️ **Choosing a tag:** in the Designer, the Explorer, reports and the Historian, the list now shows in your language what each tag is, such as an input or an output, a number or a text.
+- 🌍 **Translations:** the documentation in French, Arabic and Chinese reads better and uses the same words as the app, with up-to-date pictures.
+
+### 🛠️ Fixed
+
+- ✏️ **Wording:** one label of the Designer in French and one label of invitations in Chinese are corrected.
+
 ## 📅 1 January 2027 · 02:47
 
 Every date and time in SCADALGERIA now follows Algeria time.
