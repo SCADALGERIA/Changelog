@@ -2,6 +2,20 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 2 January 2027 · 12:30
+
+See where your vehicles are, live, on a map.
+
+### ✨ New
+
+- 🗺️ **Map:** a new page in Operations shows where your vehicles are now, whether they move or stand still, and their speed and battery.
+- 🛣️ **The way driven:** choose a vehicle to see its way of the last hour or of one of the last seven days, with the distance and the time at each place. This needs the Historian in your subscription.
+- 🚚 **Pictures:** give each vehicle its own picture, such as a car, a pickup, a minibus or a tanker. It is shown in the list and on the map.
+
+### 💡 Good to know
+
+- 📍 **Which vehicles appear:** every connection with a JSON tag whose address is `position` and whose value gives `latitude` and `longitude`. Tags with the address `speed`, `distance`, `battery` or `charging` are shown too when you have them.
+
 ## 📅 2 January 2027 · 11:34
 
 A new guide to the Designer, and tags described in your language.
