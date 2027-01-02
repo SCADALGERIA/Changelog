@@ -2,6 +2,30 @@
 
 Every update to SCADALGERIA, newest first. Times are in Algeria time (UTC+1).
 
+## 📅 2 January 2027 · 13:44
+
+A picture for every kind of vehicle on the map, and 159 new images for your Screens.
+
+### ✨ New
+
+- 🛵 **Vehicles on the map:** there are now 45 pictures to choose from, such as a motorcycle, a scooter, a bicycle, a cargo tricycle, a taxi, a delivery van, an ambulance, a bus and a farm tractor.
+- 🔎 **Finding a picture:** the most common vehicles come first, and you can search the others by their name in English, French, Arabic or Chinese.
+- 🖼️ **More images:** 159 new drawings in Assets for hospitals, farms, food, energy, buildings, motors, safety and networks, with more bends and branches for pipes, ducts, cables and air tubes.
+
+### 🚀 Improved
+
+- 📱 **Adding a phone:** it only needs a name now. Every phone starts with the phone icon, and you can change its picture at any time.
+- 🌀 **Turning parts:** fans, pumps and wheels turn more naturally in the newest images.
+- 🧩 **Designer:** a SCADALGERIA image you place now has the same scale as the others, so pipes, ducts and cables fit together without resizing.
+
+### 🛠️ Fixed
+
+- 🗺️ **Map:** when you show the way of the last hour, the vehicle itself stays in view.
+
+### 💡 Good to know
+
+- 🖥️ **Your Screens:** they keep the images they already use.
+
 ## 📅 2 January 2027 · 12:30
 
 See where your vehicles are, live, on a map.
